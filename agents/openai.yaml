@@ -1,0 +1,8 @@
+interface:
+  display_name: "合乎周礼"
+  short_description: "把任意话题改写成古意白话、庄重谐趣而易懂的论辩短文"
+  default_prompt: "Use $hehu-zhouli to rewrite this into 合乎周礼体：客户三天不回消息，到截仓前十分钟问还能不能出。"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools: []
